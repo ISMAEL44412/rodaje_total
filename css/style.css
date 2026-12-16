@@ -1,0 +1,145 @@
+html {
+  font-size: 62.5%;
+}
+body {
+  font-size: 16px;
+  margin: 0;
+}
+
+html {
+  box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+.contenedor {
+  max-width: 130rem;
+  margin: 0 auto;
+}
+
+.header {
+  background-image:
+    linear-gradient(rgba(28, 28, 28, 0.418)), url("../hero.jpg");
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+@media (min-width: 768px) {
+  .header {
+    background-position: 70% 50%;
+  }
+}
+
+.header {
+  border-bottom: 5rem solid rgba(0, 0, 0, 0.692);
+}
+
+/* --- Navegación principal --- */
+
+.navegacion-principal {
+  background-color: rgba(0, 0, 0, 0.367);
+  padding: 3rem;
+}
+@media (min-width: 768px) {
+  .navegacion-principal {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5rem;
+  }
+}
+
+.navegacion-principal a:hover {
+  color: red;
+}
+.navegacion-principal a {
+  color: white;
+  font-size: 1.8rem;
+}
+
+.header-principal {
+  display: grid;
+  grid-template-columns: 80% 20%;
+  justify-content: center;
+  height: 100%;
+  padding: 1rem;
+}
+@media (min-width: 768px) {
+  .header-principal {
+    display: grid;
+    grid-template-columns: 55% 45%;
+  }
+}
+.header-principal__contenido {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+}
+.header-principal h1 {
+  /* clamp(mínimo, ideal, máximo) */
+  font-size: clamp(3rem, 1rem + 2.5vw, 6rem);
+  color: white;
+  text-transform: uppercase;
+}
+
+.header-principal h1 span {
+  display: block;
+  color: red;
+  font-weight: bold;
+}
+.header-principal__contenido p {
+  font-size: 2rem;
+  color: white;
+}
+
+
+.header__enlaces {
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 2rem;
+  grid-row: 2 /3;
+  grid-column: 1 / 3;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .header__enlaces {
+    height: 8rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 2rem;
+    font-size: 2rem;
+    align-items: center;
+  }
+}
+.header-motos,
+.header-contactar {
+  padding: 2rem 5rem;
+  border-radius: 1rem;
+  color: white;
+}
+.header-motos {
+  border: 2px solid black;
+  background-color: red;
+}
+.header-contactar {
+  background-color: rgba(0, 0, 0, 0.21);
+  border: 2px solid rgb(255, 255, 255);
+}
+
+.enlaceSeleccionado {
+  color: red !important;
+
+  border-bottom: 2px solid red;
+}
