@@ -1,6 +1,12 @@
-const enlaceSeleccionado = document.querySelector("#seleccionado");
+(function () {
+  enlaceSeleccionado();
+})();
 
-if(enlaceSeleccionado) {
-  console.log(enlaceSeleccionado)
-  enlaceSeleccionado.classList.add('enlaceSeleccionado')
+function enlaceSeleccionado() {
+  const enlaceSeleccionado = document.querySelector("#seleccionado");
+
+  if (enlaceSeleccionado) {
+    console.log(enlaceSeleccionado);
+    enlaceSeleccionado.classList.add("enlaceSeleccionado");
+  }
 }
