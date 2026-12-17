@@ -1,6 +1,7 @@
 html {
   font-size: 62.5%;
 }
+
 body {
   font-size: 16px;
   margin: 0;
@@ -9,6 +10,7 @@ body {
 html {
   box-sizing: border-box;
 }
+
 *,
 *:before,
 *:after {
@@ -26,14 +28,17 @@ a {
 
 .header {
   background-image:
-    linear-gradient(rgba(28, 28, 28, 0.418)), url("../hero.avif");
+    linear-gradient(rgba(28, 28, 28, 0.418)), url("../hero-movile.jpg");
   height: 100vh;
   background-repeat: no-repeat;
   background-position: 35% 100%;
   background-size: cover;
 }
+
 @media (min-width: 768px) {
   .header {
+    background-image:
+      linear-gradient(rgba(28, 28, 28, 0.418)), url("../hero.avif");
     background-position: 70% 50%;
   }
 }
@@ -48,6 +53,7 @@ a {
   background-color: rgba(0, 0, 0, 0.367);
   padding: 3rem;
 }
+
 @media (min-width: 768px) {
   .navegacion-principal {
     display: flex;
@@ -60,6 +66,7 @@ a {
 .navegacion-principal a:hover {
   color: red;
 }
+
 .navegacion-principal a {
   color: white;
   font-size: 1.8rem;
@@ -72,18 +79,21 @@ a {
   height: 100%;
   padding: 1rem;
 }
+
 @media (min-width: 768px) {
   .header-principal {
     display: grid;
     grid-template-columns: 55% 45%;
   }
 }
+
 .header-principal__contenido {
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: 2rem;
 }
+
 .header-principal h1 {
   /* clamp(mínimo, ideal, máximo) */
   font-size: clamp(3rem, 1rem + 2.5vw, 6rem);
@@ -96,6 +106,7 @@ a {
   color: red;
   font-weight: bold;
 }
+
 .header-principal__contenido p {
   font-size: 2rem;
   color: white;
@@ -111,6 +122,7 @@ a {
   grid-column: 1 / 3;
   text-align: center;
 }
+
 @media (min-width: 768px) {
   .header__enlaces {
     height: 8rem;
@@ -122,29 +134,34 @@ a {
     align-items: center;
   }
 }
+
 .header-motos,
 .header-contactar {
   padding: 2rem 5rem;
   border-radius: 1rem;
   color: white;
 }
+
 .header-motos {
   border: 2px solid black;
   background-color: red;
   transition: background-color 0.5s ease;
 }
+
 .header-motos:hover {
   background-color: rgb(159, 7, 7);
 }
+
 .header-contactar {
   background-color: rgba(0, 0, 0, 0.21);
   border: 2px solid rgb(255, 255, 255);
   transition: background-color 0.5s ease;
 }
+
 .header-contactar:hover {
   background-color: rgb(0, 0, 0);
 }
-    
+
 
 .enlaceSeleccionado {
   color: red !important;
