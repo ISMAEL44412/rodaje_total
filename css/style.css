@@ -104,7 +104,7 @@ a {
   padding: 1rem;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1000px) {
   .header-principal {
     display: grid;
     grid-template-columns: 55% 45%;
@@ -126,7 +126,7 @@ a {
   text-align: center;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1000px) {
   .header-principal h1 {
     text-align: start;
   }
@@ -145,7 +145,7 @@ a {
   text-align: center;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1000px) {
   .header-principal__contenido p {
 
     text-align: start;
@@ -164,7 +164,7 @@ a {
   text-align: center;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1000px) {
   .header__enlaces {
     height: 8rem;
     display: flex;
