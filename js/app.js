@@ -31,9 +31,16 @@ function menuDesplegable() {
 
   function mostrarMenu() {
     const menuBtn = document.querySelector('.menu-btn');
+    const menuSvg = document.querySelector('.menu-icono');
     const enlaces = document.querySelector('.enlaces');
     menuBtn.addEventListener("click", (event) => {
       enlaces.classList.toggle('ocultar');
+
+      if(!enlaces.classList.contains('ocultar')) {
+        menuSvg.src = "../x.svg";
+      } else {
+        menuSvg.src = "../bars-solid-full.svg";
+      }
       enlaces.classList.add('enlaces');
     });
   }
