@@ -37,10 +37,10 @@ function menuDesplegable() {
       enlaces.classList.toggle('ocultar');
 
       if(!enlaces.classList.contains('ocultar')) {
-        menuSvg.src = "../x.svg";
+        menuSvg.src = "./x.svg";
         menuSvg.alt = "Icono ocultar menu"
       } else {
-        menuSvg.src = "../bars-solid-full.svg";
+        menuSvg.src = "./bars-solid-full.svg";
         menuSvg.alt = "Icono mostrar menu"
       }
       enlaces.classList.add('enlaces');
