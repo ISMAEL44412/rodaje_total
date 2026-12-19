@@ -227,3 +227,60 @@ a {
 .mostrar {
   display: block;
 }
+
+
+/* Main informacion */
+.icono {
+  width: 5rem;
+}
+
+.informacion {
+  background-color: black;
+}
+@media (min-width: 768px) {
+    .informacion {
+      height: 20rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+}
+
+.informacion__contenedor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 2rem;
+}
+@media (min-width: 768px) {
+    .informacion__contenedor {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      margin: 0 auto;
+    }
+}
+@media (min-width: 1000px) {
+    .informacion__contenedor {
+      display: flex;
+      flex-direction: row;
+    }
+}
+.main__info {
+  color: white;
+  display: flex;
+  width: 35rem;
+  gap: 2rem;
+  padding: 0 2rem;
+}
+.main__info p {
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 2rem;
+}
+.main__info p span {
+  display: block;
+  font-weight: normal;
+  text-transform: lowercase;
+}
