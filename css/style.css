@@ -25,7 +25,11 @@ h4 {
 }
 
 a,
-p {
+p,
+button,
+label,
+span,
+option {
   font-family: "Montserrat", sans-serif;
 }
 
@@ -34,8 +38,8 @@ a {
 }
 
 .contenedor {
-  max-width: 130rem;
   margin: 0 auto;
+  width: min(95%, 130rem);
 }
 
 .header {
@@ -232,75 +236,219 @@ a {
 /* Main informacion */
 .icono {
   width: 5rem;
+  flex-shrink: 0;
 }
 
 .informacion {
   background-color: black;
+  padding: 2rem 0 10rem 0;
 }
 
-@media (min-width: 768px) {
-  .informacion {
-    height: 20rem;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-}
 
 .informacion__contenedor {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+
 }
 
 @media (min-width: 768px) {
   .informacion__contenedor {
-    display: grid;
     grid-template-columns: repeat(2, 1fr);
-    margin: 0 auto;
   }
 }
 
 @media (min-width: 1000px) {
   .informacion__contenedor {
-    display: flex;
-    flex-direction: row;
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
 .main__info {
   color: white;
   display: flex;
-  width: 35rem;
-  gap: 2rem;
-  padding: 0 2rem;
+  align-items: center;
+  gap: 1.5rem;
 }
 
 .main__info p {
   text-transform: uppercase;
   font-weight: 900;
-  font-size: 2rem;
+  font-size: 1.8rem;
+  margin: 0;
+  line-height: 1.2;
 }
 
 .main__info p span {
   display: block;
   font-weight: normal;
   text-transform: lowercase;
+  font-size: 1.6rem;
+}
+
+/* Filtros */
+.filtro-activo {
+  background-color: red;
+  color: white;
+  font-weight: bold;
+}
+
+.seccion-filtros {
+  margin-top: -6rem;
+  position: relative;
+}
+
+.seccion-filtros__contenedor {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  gap: 2rem;
+  border-radius: 1rem;
+  background-color: white;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 
 
+.filtros-estado button {
+  font-size: 1.4rem;
+  padding: 1rem;
+  text-align: center;
+  width: 10rem;
+  border: 1px solid black;
+  border-radius: .5rem;
+  transition: background-color .5s ease;
+  text-decoration: none;
+}
+
+@media (min-width: 768px) {
+  .filtros-estado button {
+    padding: 2rem;
+    width: 15rem;
+    font-size: 1.5rem;
+    margin: 1rem;
+  }
+}
+
+.filtros-estado button:hover {
+  background-color: rgb(189, 6, 6);
+  color: white;
+  font-weight: bold;
+}
+
+
+
+.filtros-busqueda {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+@media (min-width: 485px) {
+  .filtros-busqueda {
+    display: flex;
+    justify-content: start;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+
+.boton-buscar {
+  width: 20rem;
+  padding: 2rem 0;
+}
+
+
+
+
+.filtros-busqueda label {
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  border: 1px solid black;
+  border-radius: .5rem;
+}
+
+@media (min-width: 768px) {
+  .filtros-busqueda label {
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border: 1px solid black;
+    border-radius: .5rem;
+  }
+}
+
+.filtros-busqueda label span {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
 /* logos - marcas*/
 
+.marcas-titulo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .marcas-titulo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.marcas-titulo h2 {
+  text-transform: uppercase;
+  color: red;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .marcas-titulo h2 {
+    font-size: 2rem;
+    text-align: start;
+  }
+}
+
+.marcas-titulo span {
+  display: block;
+  color: black;
+  text-transform: unset;
+  font-size: 2.2rem;
+}
+
+@media (min-width: 768px) {
+  .marcas-titulo span {
+    font-size: 2.5rem;
+  }
+}
+
+.marcas-titulo a {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  color: black;
+  align-self: flex-end;
+}
 
 
 .marcas {
-  display: flex;
+  display: grid;
   gap: 2rem;
   margin: 2rem 0;
   align-items: unset;
+  flex-shrink: 0;
 
 }
 
@@ -317,4 +465,42 @@ a {
 
 .marca__imagen {
   height: auto;
+}
+
+
+/* CARRUSEL */
+.marcas-carrusel {
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+  /* Opcional: difumina suavemente los bordes izquierdo y derecho */
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.marcas {
+  display: flex;
+  gap: 24px;
+  padding-right: 24px;
+  /* Igual al gap para que el bucle no dé saltos */
+  flex-shrink: 0;
+  animation: deslizarMarcas 18s linear infinite;
+}
+
+.marca {
+  flex-shrink: 0;
+  width: 160px;
+  /* Ajusta al ancho de tus tarjetas */
+  text-align: center;
+}
+
+
+
+@keyframes deslizarMarcas {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
 }

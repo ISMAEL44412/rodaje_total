@@ -1,6 +1,7 @@
 (function () {
   enlaceSeleccionado();
   menuDesplegable();
+  carrusel();
 })();
 
 function enlaceSeleccionado() {
@@ -36,7 +37,7 @@ function menuDesplegable() {
     menuBtn.addEventListener("click", (event) => {
       enlaces.classList.toggle('ocultar');
 
-      if(!enlaces.classList.contains('ocultar')) {
+      if (!enlaces.classList.contains('ocultar')) {
         menuSvg.src = "./assets/icons/x.svg";
         menuSvg.alt = "Icono ocultar menu"
       } else {
@@ -51,4 +52,15 @@ function menuDesplegable() {
   window.addEventListener('resize', comprobarTamano);
 
   mostrarMenu();
+}
+
+function carrusel() {
+  const carruselMarcas = document.querySelector(".marcas-carrusel");
+  const listaMarcas = document.querySelector(".marcas");
+
+  if (carruselMarcas && listaMarcas) {
+    const clon = listaMarcas.cloneNode(true);
+    clon.setAttribute("aria-hidden", "true"); // Evita que los lectores de pantalla lean las marcas dos veces
+    carruselMarcas.appendChild(clon);
+  }
 }
