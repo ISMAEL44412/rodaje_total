@@ -40,7 +40,7 @@ a {
 
 .header {
   background-image:
-    linear-gradient(rgba(28, 28, 28, 0.418)), url("../hero-movile.jpg");
+    linear-gradient(rgba(28, 28, 28, 0.418)), url("../assets/img/ui/hero-movile.jpg");
   height: 100vh;
   background-repeat: no-repeat;
   background-position: 35% 100%;
@@ -54,7 +54,7 @@ a {
 @media (min-width: 768px) {
   .header {
     background-image:
-      linear-gradient(rgba(28, 28, 28, 0.418)), url("../hero.avif");
+      linear-gradient(rgba(28, 28, 28, 0.418)), url("../assets/img/ui/hero.avif");
     background-position: 70% 50%;
   }
 }
