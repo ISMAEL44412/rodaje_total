@@ -237,13 +237,14 @@ a {
 .informacion {
   background-color: black;
 }
+
 @media (min-width: 768px) {
-    .informacion {
-      height: 20rem;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
+  .informacion {
+    height: 20rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 }
 
 .informacion__contenedor {
@@ -254,19 +255,22 @@ a {
   width: 100%;
   padding: 2rem;
 }
+
 @media (min-width: 768px) {
-    .informacion__contenedor {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      margin: 0 auto;
-    }
+  .informacion__contenedor {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 auto;
+  }
 }
+
 @media (min-width: 1000px) {
-    .informacion__contenedor {
-      display: flex;
-      flex-direction: row;
-    }
+  .informacion__contenedor {
+    display: flex;
+    flex-direction: row;
+  }
 }
+
 .main__info {
   color: white;
   display: flex;
@@ -274,13 +278,43 @@ a {
   gap: 2rem;
   padding: 0 2rem;
 }
+
 .main__info p {
   text-transform: uppercase;
   font-weight: 900;
   font-size: 2rem;
 }
+
 .main__info p span {
   display: block;
   font-weight: normal;
   text-transform: lowercase;
+}
+
+
+/* logos - marcas*/
+
+
+
+.marcas {
+  display: flex;
+  gap: 2rem;
+  margin: 2rem 0;
+  align-items: unset;
+
+}
+
+.marca {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  width: 20rem;
+  padding-top: 2rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.marca__imagen {
+  height: auto;
 }
