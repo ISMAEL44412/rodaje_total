@@ -62,6 +62,57 @@
         </div>
       </div>
     </section>
+    <!-- Filtros-->
+    <section class="seccion-filtros">
+      <div class="contenedor seccion-filtros__contenedor">
+        <div class="filtros-estado">
+          <button data-estado="todas" title="Todas las motos" id="todas" class="filtro-activo">Todas</button>
+          <button data-estado="nuevas" title="Motos nuevas" id="nuevas">Nuevas</button>
+          <button data-estado="usadas" title="Motos Usadas" id="usadas">Usadas</button>
+          <button data-estado="electricas" title="Motos electricas" id="electricas">Electricas</button>
+        </div>
+        <div class="filtros-busqueda">
+          <label class="campo-marca" for="marca">
+            <span>Marca</span>
+            <select name="marca" id="marca">
+              <option value="todas" selected>Todas</option>
+              <option value="honda">Honda</option>
+              <option value="yamaha">Yamaha</option>
+              <option value="royal">Royal Enfield</option>
+              <option value="bajaj">Bajaj</option>
+            </select>
+          </label>
+          <label class="campo-tipo" for="tipo">
+            <span>Tipo de moto</span>
+            <select name="tipo" id="tipo">
+              <option value="todas" selected>Todas</option>
+              <option value="cub">Cub</option>
+              <option value="calle">Calle / Urbana</option>
+              <option value="naked">Naked</option>
+              <option value="on-off">On-off</option>
+              <option value="enduro">Enduro</option>
+              <option value="scooter">Scooter</option>
+              <option value="touring">Touring / Trail</option>
+              <option value="custom">Custom / Chopper</option>
+              <option value="deportiva">Deportiva</option>
+              <option value="cuatriciclo">Cuatriciclo / UTV</option>
+            </select>
+          </label>
+          <label class="campo-ubicacion" for="ubicacion">
+            <span>Ubicacion</span>
+            <select name="ubicacion" id="ubicacion">
+              <option value="todas" selected>Todo el país</option>
+              <option value="salta">Salta</option>
+              <option value="jujuy">Jujuy</option>
+              <option value="tucuman">Tucumán</option>
+              <option value="buenos-aires">Buenos Aires / CABA</option>
+              <option value="cordoba">Córdoba</option>
+            </select>
+          </label>
+        </div>
+        <button type="button" class="boton-buscar" id="buscar" title="buscar">Buscar</button>
+      </div>
+    </section>
   </main>
   <script src="js/app.js">
 
