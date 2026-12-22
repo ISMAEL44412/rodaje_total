@@ -389,7 +389,9 @@ a {
 }
 
 /* logos - marcas*/
-
+.seccion-marcas {
+  margin-top: 5rem;
+}
 .marcas-titulo {
   display: flex;
   flex-direction: column;
