@@ -358,6 +358,15 @@ a {
 .boton-buscar {
   width: 20rem;
   padding: 2rem 0;
+  border: 1px solid black;
+  transition: background-color .5s ease;
+  border-radius: .5rem;
+}
+
+.boton-buscar:hover {
+  background-color: rgb(189, 6, 6);
+  color: white;
+  font-weight: bold;
 }
 
 
@@ -392,7 +401,8 @@ a {
 .seccion-marcas {
   margin-top: 5rem;
 }
-.marcas-titulo {
+
+.titulo-seccion {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -400,14 +410,14 @@ a {
 }
 
 @media (min-width: 768px) {
-  .marcas-titulo {
+  .titulo-seccion {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
   }
 }
 
-.marcas-titulo h2 {
+.titulo-seccion h2 {
   text-transform: uppercase;
   color: red;
   font-size: 1.8rem;
@@ -415,13 +425,13 @@ a {
 }
 
 @media (min-width: 768px) {
-  .marcas-titulo h2 {
+  .titulo-seccion h2 {
     font-size: 2rem;
     text-align: start;
   }
 }
 
-.marcas-titulo span {
+.titulo-seccion span {
   display: block;
   color: black;
   text-transform: unset;
@@ -429,12 +439,12 @@ a {
 }
 
 @media (min-width: 768px) {
-  .marcas-titulo span {
+  .titulo-seccion span {
     font-size: 2.5rem;
   }
 }
 
-.marcas-titulo a {
+.titulo-seccion a {
   display: flex;
   flex-direction: row;
   justify-content: center;
@@ -477,6 +487,7 @@ a {
   display: flex;
   /* Opcional: difumina suavemente los bordes izquierdo y derecho */
   mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  margin-bottom: 4rem;
 }
 
 .marcas {
@@ -505,4 +516,183 @@ a {
   100% {
     transform: translateX(-100%);
   }
+}
+
+
+
+/* Motos */
+
+.motos {
+  margin: 2rem 0;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 2rem;
+}
+
+@media (min-width: 800px) {
+  .motos {
+    margin: 2rem 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .motos {
+    margin: 2rem 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+.moto {
+  padding: 1rem;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  border-radius: 1rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.moto__imagen {
+  width: auto;
+  height: 18rem;
+  padding: 0 1rem;
+}
+
+@media (min-width: 1000px) {
+  .moto__imagen {
+    width: 35rem;
+  }
+}
+
+.moto__titulo {
+  text-align: center;
+  font-weight: bold;
+}
+
+.motos__enlaces {
+  margin: 2rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.motos__enlace {
+  font-weight: bold;
+  background-color: black;
+  color: white;
+  padding: 1.5rem 2rem;
+  border-radius: 1rem;
+}
+
+.asesoramiento {
+  background-color: red;
+
+}
+
+/* CTA-FINAL */
+.cta-final {
+  background-color: black;
+  height: 20rem;
+}
+@media (min-width: 768px) {
+  .cta-final {
+    background-color: black;
+    height: 40rem;
+  }
+}
+@media (min-width: 1100px) {
+  .cta-final {
+    background-color: black;
+    height: 60rem;
+  }
+}
+
+.cta-final__contenido {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .cta-final__contenido {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.cta-final__texto {
+  color: white;
+}
+
+.cta-final__subtitulo,
+.cta-final__texto-span {
+  color: red;
+  font-weight: bold;
+}
+
+.cta-final__subtitulo {
+  text-transform: uppercase;
+}
+
+.cta-final__texto h2 {
+  font-size: 1.7rem;
+}
+
+@media (min-width: 768px) {
+  .cta-final__texto h2 {
+    font-size: 5rem;
+  }
+}
+
+.cta-final__texto h2 span {
+  display: block;
+}
+
+.cta-final__imagen img {
+  height: 20rem;
+}
+
+@media (min-width: 768px) {
+  .cta-final__imagen img {
+    height: 40rem;
+  }
+
+}
+
+@media (min-width: 1100px) {
+  .cta-final__imagen img {
+    height: 60rem;
+  }
+
+}
+
+.cta-final__parrafo {
+  font-weight: normal;
+  text-transform: capitalize;
+  color: white;
+  font-size: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .cta-final__parrafo {
+    font-size: 2rem;
+  }
+}
+
+.footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 2rem;
 }
