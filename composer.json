@@ -1,0 +1,17 @@
+{
+    "name": "ismig/rodaje_total",
+    "description": "Proyecto propio para aprendizaje",
+    "autoload": {
+        "psr-4": {
+            "Models\\": "app/models",
+            "Controllers\\": "app/controllers"
+        }
+    },
+    "authors": [
+        {
+            "name": "ISMAEL44412",
+            "email": "rig8528@gmail.com"
+        }
+    ],
+    "require": {}
+}
